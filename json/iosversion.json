@@ -45,8 +45,9 @@
     "storeUrl": "https://apps.apple.com/us/app/6744047936"
   },
   "ads": {
-    "adBannerId": "ca-app-pub-9466208912171538/5464943036",
-    "adIntersId": "ca-app-pub-9466208912171538/8054691122",
+    "adBannerId": "ca-app-pub-6989746781194349/3038313871",
+    "adIntersId": "",
+    "adNativeId": "ca-app-pub-6989746781194349/6594773325",
     "isAdAllowOtherStoreApp": false,
     "isLimitedAds": true
   },
